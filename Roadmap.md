@@ -1,6 +1,8 @@
 # Technical goals
 (the actual code, makefiles, documentation, etc)
 * coreboot inside buildroot with buildroots toolchain
+* remove dead boards from coreboot tree, and completely deblob (both via a script applied to master?)
+* add ability to build blobless X200 firmware from source as an example for other GM45 boards, (using blobtool etc)
 * integrate payloads in buildroot: seabios (easy), petitboot (done), grub
 * other payloads like u-boot are in buildroot: investigate
 * build system shall use GNU compatible configure and make interface where possible.
