@@ -1,4 +1,4 @@
-# Conduct
+# Personal Conduct
 
 The librecore community is committed to maintaining a welcoming, civil and constructive environment. We expect the following standards to be observed and upheld by all participants in any community forum (mailing lists, GitHub, IRC, etc.).
 
