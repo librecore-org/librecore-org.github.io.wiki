@@ -17,3 +17,4 @@ pushing to the docs folder shall update wiki (?)
 (how to organise project infrastructure: website, git, distribution, mailing list, irc, ...)
 * We shall have a central git repository for the source code with read/write access to a maintained list of users, and a separate repository for the website with similar access control.  Public access shall be read only.
 * Email regarding the project should go to a mailing list which we can all subscribe to as well as users and we shall use #librecore on Freenode for real-time collaboration.
+* GPG signing??
