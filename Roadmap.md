@@ -2,7 +2,6 @@
 (the actual code, makefiles, documentation, etc)
 * coreboot inside buildroot with buildroots toolchain
 * integrate payloads in buildroot: seabios (easy), petitboot (done), grub
-* integrate other needed tools in buildroot?: flashrom, coreboot tools (cbfstool, nvramtool, ...), blobtool (igbe, ifd), buc.ts (flashing x60)
 * other payloads like u-boot are in buildroot: investigate
 * build system shall use GNU compatible configure and make interface where possible.
 * documentation in markdown (or rst?) shall generate wiki and shall be part of source code repo such that
