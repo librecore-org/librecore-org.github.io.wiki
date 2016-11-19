@@ -8,6 +8,7 @@
 * build system shall use GNU compatible configure and make interface where possible.
 * documentation in markdown (or rst?) shall generate wiki and shall be part of source code repo such that
 pushing to the docs folder shall update wiki (?)
+* Add new provider for updating librecore firmwares (bios/ec/battery/other) in fwupd, See https://github.com/hughsie/fwupd#adding-a-new-provider 
 
 # Institutional goals
 (how to form a community and how should it be)
